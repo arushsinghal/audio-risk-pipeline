@@ -1,0 +1,7 @@
+faster-whisper>=1.0.3
+transformers>=4.39.0
+torch>=2.2.0
+pandas>=2.1.0
+tqdm>=4.66.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0

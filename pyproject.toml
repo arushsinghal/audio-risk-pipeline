@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sarvam-threat-pipeline"
+version = "0.1.0"
+description = "Parallel audio threat triage pipeline for Indian national security workflows"
+readme = "THREAT_PIPELINE.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Arush Singhal" }
+]
+dependencies = [
+  "faster-whisper>=1.0.3",
+  "transformers>=4.39.0",
+  "torch>=2.2.0",
+  "pandas>=2.1.0",
+  "tqdm>=4.66.0",
+  "sentencepiece>=0.2.0",
+  "protobuf>=4.25.0"
+]
+
+[project.scripts]
+threat-pipeline = "threat_pipeline.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["threat_pipeline"]

@@ -1,0 +1,56 @@
+# OS
+.DS_Store
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+.uvenv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Runtime logs
+*.log
+
+# Model/cache artifacts
+.cache/
+.huggingface/
+
+# Local outputs and generated data
+outputs/
+*.jsonl
+*.csv
+sample_silence.wav
+
+# Optional: keep large media out by default
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.aac
+*.wma
